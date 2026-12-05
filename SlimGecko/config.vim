@@ -211,3 +211,7 @@ if has('gui_running')
     inoremap <C-S-v> <C-r>+
 endif
 
+command! Retab set noexpandtab | %retab!
+command! Respace set expandtab | %retab!
+command! ToggleTabs set expandtab! | %retab! | set expandtab?
+command! VimConfig edit ~/.vimrc
