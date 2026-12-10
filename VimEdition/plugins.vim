@@ -10,6 +10,8 @@ call plug#begin()
 	Plug 'preservim/nerdtree'
 	Plug 'Xuyuanp/nerdtree-git-plugin'
 	Plug 'tiagofumo/vim-nerdtree-syntax-highlight'
+	Plug 'PhilRunninger/nerdtree-buffer-ops'
+	Plug 'PhilRunninger/nerdtree-visual-selection'
 	Plug 'preservim/nerdcommenter'
 	Plug 'ryanoasis/vim-devicons'
 	Plug 'tpope/vim-surround'
