@@ -110,8 +110,9 @@ nnoremap <M-]> :tabnext<CR>
 tnoremap <M-[> <C-\><C-n>:tabprevious<CR>
 tnoremap <M-]> <C-\><C-n>:tabnext<CR>
 
-" LazyGit
-nnoremap <leader>g :tab terminal ++close lazygit<CR>
+" Lazy CLI
+nnoremap <leader>lg :tab terminal ++close lazygit<CR>
+nnoremap <leader>ld :tab terminal ++close lazydocker<CR>
 
 " OpenCode
 nnoremap <leader>o :tab terminal ++close opencode<CR>
