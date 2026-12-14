@@ -164,7 +164,13 @@ endfunction
 
 nnoremap <leader>tr :call Toggle_Transparency()<CR>
 
+" Tab commands
 command! Retab set noexpandtab | %retab!
 command! Respace set expandtab | %retab!
 command! ToggleTabs set expandtab! | %retab! | set expandtab?
+
+" Set tab size
+command! -nargs=1 TabSize execute 'set shiftwidth=<args> tabstop=<args> softtabstop=<args>'
+
+" Access to vimrc
 command! VimConfig edit ~/.vimrc
