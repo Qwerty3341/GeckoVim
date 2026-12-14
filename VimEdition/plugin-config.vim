@@ -213,7 +213,12 @@ nnoremap <silent> <leader>f :Files<CR>
 let g:vim_markdown_conceal = 0
 let g:vim_markdown_conceal_code_blocks = 0
 let g:vim_json_syntax_conceal = 0
-let g:polyglot_disabled = ['autoindent']
+" let g:polyglot_disabled = ['autoindent']
+augroup MyJsIndent
+  autocmd!
+  autocmd FileType javascript,javascriptreact,typescript,typescriptreact,json
+        \ setlocal tabstop=4 shiftwidth=4 softtabstop=0 expandtab
+augroup END
 
 " =============
 " Hexokinase
