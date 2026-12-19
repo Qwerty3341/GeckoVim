@@ -17,4 +17,5 @@ Plug 'rose-pine/vim'
 Plug 'wuelnerdotexe/vim-enfocado'
 Plug 'metalelf0/base16-black-metal-scheme'
 Plug 'whatyouhide/vim-gotham'
+Plug 'bluz71/vim-moonfly-colors', { 'as': 'moonfly' }
 ```
