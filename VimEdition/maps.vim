@@ -174,3 +174,6 @@ command! -nargs=1 TabSize execute 'set shiftwidth=<args> tabstop=<args> softtabs
 
 " Access to vimrc
 command! VimConfig edit ~/.vimrc
+
+" Auto indent on insert mode
+nnoremap <expr> i empty(getline('.')) ? '"_cc' : 'i'
