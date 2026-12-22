@@ -76,8 +76,8 @@ nnoremap <leader>hs :split<CR>
 "   if you want to substitute one of these characters
 "   you must put // insted of /
 
-xnoremap F "zy:%s/<C-r>=escape(@z, '/\')<CR>//gc<Left><Left><Left>
-xnoremap f "zy:.,$s/<C-r>=escape(@z, '/\')<CR>//gc<Left><Left><Left>
+xnoremap \F "zy:%s/<C-r>=escape(@z, '/\')<CR>//gc<Left><Left><Left>
+xnoremap \f "zy:.,$s/<C-r>=escape(@z, '/\')<CR>//gc<Left><Left><Left>
 
 " Panels improved
 " Uncomment this maps if you dont want to use the plugin tmux navigator
