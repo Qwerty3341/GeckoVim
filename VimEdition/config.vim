@@ -36,11 +36,6 @@ set autoindent
 set foldmethod=indent 
 set foldlevel=50
 
-" Comments
-set formatoptions+=r
-" set formatoptions+=o
-set formatoptions+=/
-
 " Improved Search
 set incsearch
 set hlsearch

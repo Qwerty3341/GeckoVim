@@ -220,6 +220,11 @@ augroup MyJsIndent
         \ setlocal tabstop=4 shiftwidth=4 softtabstop=0 expandtab
 augroup END
 
+augroup comments
+  autocmd!
+  autocmd FileType * setlocal formatoptions+=r formatoptions-=o
+augroup END
+
 " =============
 " Hexokinase
 " =============
